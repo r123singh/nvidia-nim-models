@@ -1,4 +1,4 @@
-$apiKey = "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"   # from build.nvidia.com
+$apiKey = "nav-xxxx"   # from build.nvidia.com
 $uri    = "https://ai.api.nvidia.com/v1/genai/black-forest-labs/flux.1-dev"
 
 $headers = @{
